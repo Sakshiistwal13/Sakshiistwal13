@@ -12,7 +12,7 @@
 
 - 🌱 I’m currently learning **Machine Learning** and **Agentic AI**
 
-- 📫 How to reach me **sakshi.istwal13@gmail.com**
+- 📫 How to reach me **istwalsakshi1302@gmail.com**
 
 - ⚡ Fun fact **I think I am funny :)**
   
