@@ -75,6 +75,14 @@ WHERE  curiosity = 'always on';
 | [Credit Card Transaction and Customer Analysis](https://github.com/Sakshiistwal13/Credit-card-Transaction-and-Customer-Analysis) | Power BI, SQL, DAX | Spending patterns across age groups |
 | [Bank Loan Report](https://github.com/Sakshiistwal13/Bank-Loan-Report-Analysis) | Excel | Two linked dashboards on loan applications and performance |
 
+## From dashboards to models
+
+<div align="center">
+
+<img src="assets/journey.svg" width="100%" alt="My path so far. October 2024: analytics with SQL, Excel, Power BI, and Tableau across 5 dashboard projects. December 2026: machine learning with credit card fraud detection, 0.946 cross-validated AUC. December 2026: an ML product, VenturePulse AI, live as a Streamlit app. Next: Agentic AI, currently learning." />
+
+</div>
+
 ## Tech stack
 
 | Area | Tools |
